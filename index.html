@@ -465,6 +465,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .about{position:relative;overflow:hidden;background:var(--sand2);container-type:inline-size;min-height:calc(650/1440*100cqw)}
 .about .art{position:absolute;left:0;top:0;width:100%;height:100%;z-index:2}
 .about .art-m,.why .why-m,.about .art-t,.why .why-t{display:none}
+br.mb{display:none}
 .about .ppl{position:absolute;bottom:0;pointer-events:none;z-index:3}
 .about .p1{left:calc(115/1440*100cqw);width:calc(318/1440*100cqw)}
 .about .p2{left:calc(344/1440*100cqw);width:calc(338/1440*100cqw)}
@@ -772,6 +773,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 /* ===== 設計師手機版（390）：首頁 ===== */
 @media (max-width:640px){
   :root{--m:calc(100vw/390)}
+  br.mb{display:inline}
+  .pn{display:none}
   .hero{overflow-x:clip}
   .hero .scroll{display:none}
   .hero .stage{padding:44px 0 0;text-align:center}
@@ -1194,7 +1197,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     <p class="label rv">02 / 為什麼是餵你好</p>
     <p class="h-en rv" aria-hidden="true">Warmth. Trust. Care</p>
     <h2 class="h-zh rv" id="h-why">不是媒合平台，<br>是每一趟都親自到的那個人。</h2>
-    <p class="lead rv">把家和鑰匙交給別人，需要的不只是口頭保證。我們用三件具體的事，讓您真的放心。</p>
+    <p class="lead rv">把家和鑰匙交給別人，需要的不只是口頭保證。<br class="mb">我們用三件具體的事，讓您真的放心。</p>
 
     <div class="trio rv">
       <div class="c">
@@ -1258,7 +1261,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
       <p class="label">03 / 餵你好的服務</p>
       <p class="h-en" aria-hidden="true">Our Service</p>
       <h2 class="h-zh" id="h-svc">每一趟，至少40分鐘。</h2>
-      <p class="lead">高雄到府餵貓，不趕時間、不敷衍。到府後，我們把牠的日常一件件做好，並完整回報。</p>
+      <p class="lead">高雄到府餵貓，不趕時間、不敷衍。<br class="mb">到府後，我們把牠的日常一件件做好，並完整回報。</p>
     </div>
     <ul class="svc-list rv">
       <li><img src="images/icon-bowl.webp" width="270" height="231" alt="" loading="lazy"><div><p class="pt">Point 01</p><h3>餵食・換水・備餐</h3><p>依您交代的飼料、罐頭份量與時間餵食，備上乾淨的水。</p></div></li>
@@ -1332,7 +1335,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
     </div>
     <p class="fn">＊ 實際金額以免費家訪後的報價與《貓咪照護資料與費用結算表》所載為準。</p>
     <div class="est rv">
-      <div><h3>看完覺得複雜？不用自己算</h3><p>告訴我們住址區域、貓咪數量、日期與需求，LINE 上免費協助估價。</p></div>
+      <div><h3>看完覺得複雜？不用自己算</h3><p>告訴我們住址區域、貓咪數量、日期與需求<span class="pn">，</span><br class="mb">LINE 上免費協助估價<span class="pn">。</span></p></div>
       <a class="pill pill-o" href="https://lin.ee/QYVypOX" target="_blank" rel="noopener">加 LINE 預約・免費家訪 <svg class="ar" aria-hidden="true"><use href="#arr"/></svg></a>
     </div>
   </div>
@@ -1361,7 +1364,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <div class="wrap">
     <p class="eb rv">預約前先知道</p>
     <h2 class="h-zh rv" id="h-notice">多一點了解，多一份安心。</h2>
-    <p class="lead rv">簽約前，我們會再逐項跟您確認。以下是最常被問到、也最想讓您事先知道的事。</p>
+    <p class="lead rv">簽約前，我們會再逐項跟您確認。<br class="mb">以下是最常被問到、也最想讓您事先知道的事。</p>
     <div class="ngrid rv">
       <div class="nc"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>抵達時間</h3><p>預約時選好每趟的預定抵達時間，實際到府以前後 15 分鐘為緩衝，超出時我們會主動通知您。</p></div>
       <div class="nc"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/></svg>費用與付款</h3><p>4 趟內全額預付，5 趟起先付 50% 訂金，餘款依約定日結清。可用現金、轉帳、LINE Pay。</p></div>
