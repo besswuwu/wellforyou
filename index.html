@@ -567,9 +567,9 @@ br.mb{display:none}
   .fcol.nav2{left:calc(134*var(--k));top:calc(462*var(--k));gap:4px;font-size:13px}
   .fcol.soc{left:calc(136*var(--k));top:calc(692.1*var(--k));gap:calc(12*var(--k))}
   .fcol.soc a{width:calc(28.8*var(--k));height:calc(28.8*var(--k))}
-  .fbot .cp{left:calc(133*var(--k));top:calc(810*var(--k))}
+  .fbot .cp{left:calc(133*var(--k));top:calc(810*var(--k));font-size:11px}
   .fbot .pill{left:calc(133*var(--k));top:calc(750*var(--k));width:calc(229*var(--k));height:calc(42*var(--k));font-size:20px;padding:0;justify-content:center;gap:27px}
-  .top-btn{right:calc(21*var(--k));top:calc(-58*var(--k));width:40px;height:40px;font-size:9px;gap:0}
+  .top-btn{right:calc(21*var(--k));top:calc(-20*var(--k));width:40px;height:40px;font-size:9px;gap:0}
   .top-btn .ar{width:16px;height:16px}
   .kits{width:calc(170*var(--k))}
   .kits .k1{top:calc(507*var(--k));--w:calc(131*var(--k));--l:calc(-18*var(--k))}
@@ -1554,7 +1554,7 @@ br.mb{display:none}
   /* 觸控裝置（平板橫式）沒有滑鼠移過，頁尾進入畫面時讓三隻貓咪自己跑出來 */
   var ft=d.querySelector('.foot');
   if(ft&&'IntersectionObserver' in window&&window.matchMedia&&matchMedia('(hover:none)').matches){
-    var cue=ft.querySelector('.fbot .pill')||ft;new IntersectionObserver(function(es){es.forEach(function(e){ft.classList.toggle('seen',e.isIntersecting);});},{threshold:1}).observe(cue);
+    var cue=ft.querySelector('.fgrid h2')||ft;new IntersectionObserver(function(es){es.forEach(function(e){ft.classList.toggle('seen',e.isIntersecting||e.boundingClientRect.top<0);});},{threshold:0,rootMargin:'0px 0px -27% 0px'}).observe(cue);
   }
 
   /* 進場動畫：文字淡入、曲線描繪 */
