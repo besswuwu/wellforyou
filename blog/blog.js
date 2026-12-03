@@ -21,7 +21,7 @@
   /* 觸控裝置（平板橫式）沒有滑鼠移過，頁尾進入畫面時讓三隻貓咪自己跑出來 */
   var ft=d.querySelector('.foot');
   if(ft&&'IntersectionObserver' in window&&window.matchMedia&&matchMedia('(hover:none)').matches){
-    new IntersectionObserver(function(es){es.forEach(function(e){ft.classList.toggle('seen',e.isIntersecting);});},{threshold:.3}).observe(ft);
+    var cue=ft.querySelector('.fbot .pill')||ft;new IntersectionObserver(function(es){es.forEach(function(e){ft.classList.toggle('seen',e.isIntersecting);});},{threshold:1}).observe(cue);
   }
 
   /* 進場動畫 */
