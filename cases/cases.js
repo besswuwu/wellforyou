@@ -21,7 +21,7 @@
   /* 觸控裝置（平板橫式）沒有滑鼠移過，頁尾進入畫面時讓三隻貓咪自己跑出來 */
   var ft=d.querySelector('.foot');
   if(ft&&'IntersectionObserver' in window&&window.matchMedia&&matchMedia('(hover:none)').matches){
-    new IntersectionObserver(function(es){es.forEach(function(e){ft.classList.toggle('seen',e.isIntersecting);});},{threshold:.3}).observe(ft);
+    var cue=ft.querySelector('.fbot .pill')||ft;new IntersectionObserver(function(es){es.forEach(function(e){ft.classList.toggle('seen',e.isIntersecting);});},{threshold:1}).observe(cue);
   }
 
   /* 進場動畫 */
@@ -95,7 +95,8 @@
   /* 案例列表：分類篩選、搜尋、排序、分頁 */
   var cgrid=d.querySelector('.cgrid');
   if(cgrid){
-    var PER=+cgrid.getAttribute('data-per')||9;
+    var PERD=+cgrid.getAttribute('data-per')||9,mq=window.matchMedia?matchMedia('(max-width:640px)'):null;
+    function per(){return mq&&mq.matches?6:PERD;}
     var ccards=[].slice.call(cgrid.querySelectorAll('.case'));
     var cchips=d.querySelectorAll('.fchip');
     var cempty=d.querySelector('.empty'),cform=d.querySelector('.srch'),cq=d.getElementById('q');
@@ -129,7 +130,7 @@
       window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});
     }
     function crender(){
-      var L=clist(),n=Math.max(1,Math.ceil(L.length/PER));
+      var PER=per(),L=clist(),n=Math.max(1,Math.ceil(L.length/PER));
       if(cs.page>n)cs.page=n;
       var from=(cs.page-1)*PER,show=L.slice(from,from+PER);
       ccards.forEach(function(c){c.hidden=show.indexOf(c)<0;});
@@ -160,5 +161,6 @@
     cprev.addEventListener('click',function(){if(cs.page>1)cgo(cs.page-1);});
     cnext.addEventListener('click',function(){cgo(cs.page+1);});
     crender();
+    if(mq&&mq.addEventListener)mq.addEventListener('change',function(){cs.page=1;crender();});
   }
 })();
