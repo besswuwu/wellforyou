@@ -143,9 +143,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .fcol.nav2{left:calc(134*var(--k));top:calc(462*var(--k));gap:4px;font-size:13px}
   .fcol.soc{left:calc(136*var(--k));top:calc(692.1*var(--k));gap:calc(12*var(--k))}
   .fcol.soc a{width:calc(28.8*var(--k));height:calc(28.8*var(--k))}
-  .fbot .cp{left:calc(133*var(--k));top:calc(810*var(--k))}
+  .fbot .cp{left:calc(133*var(--k));top:calc(810*var(--k));font-size:11px}
   .fbot .pill{left:calc(133*var(--k));top:calc(750*var(--k));width:calc(229*var(--k));height:calc(42*var(--k));font-size:20px;padding:0;justify-content:center;gap:27px}
-  .top-btn{right:calc(21*var(--k));top:calc(-58*var(--k));width:40px;height:40px;font-size:9px;gap:0}
+  .top-btn{right:calc(21*var(--k));top:calc(-20*var(--k));width:40px;height:40px;font-size:9px;gap:0}
   .top-btn .ar{width:16px;height:16px}
   .kits{width:calc(170*var(--k))}
   .kits .k1{top:calc(507*var(--k));--w:calc(131*var(--k));--l:calc(-18*var(--k))}
@@ -466,10 +466,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .toc a{font-size:13px;line-height:22.4px}
   .abody h2{margin-top:55px}
   .abody h2::before{top:6px;bottom:6px}
-  .author{min-height:191px;padding:35.8px 24px 26px 180.6px}
-  .author .av{position:absolute;left:41.6px;top:50%;transform:translateY(-50%);margin:0;width:115px;height:102px}
-  .author p{font-size:15px;line-height:25px;font-weight:500}
-  .author .svc{margin-top:4px;width:171px;height:35px;background:#fff;color:var(--blue);font-size:13px;font-weight:700;box-shadow:none}
+  .author{min-height:191px;padding:36px 35px 33px 208px}
+  .author .av{position:absolute;left:42px;top:calc(50% + 4px);transform:translateY(-50%);margin:0;width:129px;height:116px}
+  .author p{margin-top:0;font-size:15px;line-height:26px;font-weight:500}
+  .author .svc{margin-top:12px;width:171px;height:31px;background:#fff;color:var(--blue);font-size:13px;font-weight:700;box-shadow:none}
   .aback{padding-top:30px}
   .pill.back{width:144px;height:33px;font-size:13px;font-weight:500}
   .related{margin-top:78px;padding-bottom:89px}
