@@ -334,6 +334,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody ol.points li{position:relative;padding:16px 22px 16px 70px;background:var(--sand);border-radius:18px;counter-increment:pt}
 .abody ol.points li::before{content:counter(pt);position:absolute;left:20px;top:14px;width:36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-family:var(--en);font-weight:700;font-size:16px;line-height:1;display:flex;align-items:center;justify-content:center}
 .abody .note{padding:18px 22px;background:var(--sand);border-radius:18px;font-size:15px;line-height:31px;color:var(--ink)}
+.abody .faq{display:grid;gap:16px}
+.abody .qa{padding:18px 24px 20px;background:var(--sand);border-radius:18px}
+.abody .qa p{margin:0}
+.abody .qa .q{font-weight:700;color:var(--ink-d)}
+.abody .qa .q::before{content:"Q";margin-right:10px;font-family:var(--en);font-weight:700;color:var(--blue)}
+.abody .qa .a{margin-top:6px}
 
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fff;-webkit-overflow-scrolling:touch}
 .tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:25px;min-width:520px}
@@ -524,6 +530,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .acover img{top:20px;width:78%;height:auto;max-height:none}
   .abody{margin-top:36.4px;font-size:13px;line-height:24px}
   .abody .note{font-size:13px;line-height:24px}
+  .abody .qa{padding:14px 18px 16px}
+  .abody .qa .q::before{margin-right:8px}
   .abody .lead{font-size:13px;line-height:24px}
   .toc .t{font-size:14px;line-height:26px}
   .toc ol{gap:3px;margin-top:8.2px}
