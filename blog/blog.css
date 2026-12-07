@@ -342,6 +342,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody .qa .q::before{content:"Q";margin-right:10px;font-family:var(--en);font-weight:700;color:var(--blue)}
 .abody .qa .a{margin-top:6px}
 
+.abody p{text-align:justify}
+.abody .tbl-hint{display:none;text-align:left}
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;-webkit-overflow-scrolling:touch}
 .tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:25px;min-width:520px}
 .tbl th,.tbl td{padding:14px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
@@ -547,6 +549,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .tbl{font-size:12px}
   .tbl th,.tbl thead th{font-size:12px}
   .tbl th,.tbl td{white-space:nowrap}
+  .abody .tbl-hint{display:block;margin-top:8px;font-size:12px;line-height:20px;color:var(--ink)}
   .author{margin-top:27px;min-height:0;padding:24px 22px 20.5px;text-align:center}
   .author .av{margin:0 auto 15px;width:95px;height:95px}
   .author b{font-size:13px}
