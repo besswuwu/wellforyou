@@ -546,6 +546,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .abody ul.plain li::before{top:9px;width:6px;height:6px}
   .tbl{font-size:12px}
   .tbl th,.tbl thead th{font-size:12px}
+  .tbl th,.tbl td{white-space:nowrap}
   .author{margin-top:27px;min-height:0;padding:24px 22px 20.5px;text-align:center}
   .author .av{margin:0 auto 15px;width:95px;height:95px}
   .author b{font-size:13px}
