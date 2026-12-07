@@ -318,7 +318,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody{margin-top:56px;min-width:0;font-size:15px;line-height:31px;color:var(--ink)}
 .abody>*{margin:0}
 .abody>*+*{margin-top:20px}
-.abody .lead{font-size:inherit;line-height:inherit;font-weight:500;color:var(--ink-d)}
+.abody .lead{font-size:inherit;line-height:inherit;font-weight:inherit;color:inherit}
 .abody strong{font-weight:inherit}
 .abody mark{background:linear-gradient(transparent calc(100% - 7.5px),rgba(253,104,46,.4) calc(100% - 7.5px));color:inherit;padding:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .abody a{color:var(--blue);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(27,61,228,.35);transition:text-decoration-color .2s}
