@@ -343,7 +343,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody .qa .a{margin-top:6px}
 
 .abody p{text-align:justify}
-.abody .tbl-hint{display:none;text-align:left}
+.abody .tbl-hint{display:none;text-align:center}
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;-webkit-overflow-scrolling:touch}
 .tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:25px;min-width:520px}
 .tbl th,.tbl td{padding:14px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
