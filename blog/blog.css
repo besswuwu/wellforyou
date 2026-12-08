@@ -424,6 +424,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .card{min-height:0}
   .abody ol.points li{padding:12px 0 12px 48px}
   .abody ol.points li::before{left:0;font-size:13px}
+  .abody ol.points li>strong{display:block}
   .pg-prev{width:auto;margin-right:6px}
   .pg-next{margin-left:6px}
   .pg-nums{gap:6px}
