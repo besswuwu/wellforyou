@@ -326,7 +326,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody>*+*{margin-top:20px}
 .abody .lead{font-size:inherit;line-height:inherit;font-weight:inherit;color:inherit}
 .abody strong{font-weight:inherit}
-.abody mark{background:linear-gradient(transparent calc(100% - 7.5px),rgba(253,104,46,.4) calc(100% - 7.5px));color:inherit;padding:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.abody mark{background:linear-gradient(transparent calc(100% - 7.5px),rgba(253,104,46,.22) calc(100% - 7.5px));color:inherit;padding:0;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .abody a{color:var(--blue);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(27,61,228,.35);transition:text-decoration-color .2s}
 .abody a:hover{text-decoration-color:var(--blue)}
 .abody h2{position:relative;margin-top:55px;padding-left:18px;font-weight:500;font-size:20px;line-height:38px;letter-spacing:0;color:var(--ink);scroll-margin-top:110px}
@@ -349,7 +349,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody .qa .a{margin-top:6px}
 
 .abody p{text-align:justify}
-.abody .tbl-hint{display:none;text-align:left}
+.abody .tbl-hint{display:none;text-align:center}
 .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;-webkit-overflow-scrolling:touch}
 .tbl{width:100%;border-collapse:collapse;font-size:14px;line-height:25px;min-width:520px}
 .tbl th,.tbl td{padding:14px 18px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
