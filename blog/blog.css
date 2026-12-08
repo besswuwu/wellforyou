@@ -332,6 +332,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .abody h2{position:relative;margin-top:55px;padding-left:18px;font-weight:500;font-size:20px;line-height:38px;letter-spacing:0;color:var(--ink);scroll-margin-top:110px}
 .abody h2::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:7px;background:var(--blue)}
 .abody h2+*{margin-top:27px}
+.abody h3{margin-top:32px;font-weight:700;font-size:16px;line-height:31px;color:var(--ink-d)}
+.abody h3+*{margin-top:8px}
+.abody pre{padding:18px 22px;background:var(--sand);border-radius:18px;font-family:inherit;font-size:14px;line-height:28px;color:var(--ink);white-space:pre-wrap;overflow-wrap:anywhere}
 .abody ul,.abody ol,.toc ol{list-style:none;padding:0}
 .abody ul.plain{display:grid;gap:0}
 .abody ul.plain li{position:relative;padding-left:21px}
