@@ -315,6 +315,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .acover{position:relative;margin-top:24px;height:410px;border-radius:28px;background:var(--tint,#f5efea);overflow:hidden}
 .acover img{position:absolute;left:50%;top:20px;width:560px;height:320px;transform:translateX(-50%);object-fit:contain}
 
+/* 封面 5:3（1800×1080）：寬度跟著文章欄寬，高度依比例自動算。目前是插畫預覽；換成照片時，img 改成 inset:0、width/height:100%、object-fit:cover */
+.acover.r53{height:auto;aspect-ratio:5/3}
+.acover.r53 img{left:50%;top:50%;transform:translate(-50%,-50%);width:auto;height:64%;max-width:80%;max-height:none}
+
 .abody{margin-top:56px;min-width:0;font-size:15px;line-height:31px;color:var(--ink)}
 .abody>*{margin:0}
 .abody>*+*{margin-top:20px}
