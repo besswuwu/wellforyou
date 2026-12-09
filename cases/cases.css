@@ -601,7 +601,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (hover:none){.case .cn{opacity:1}}
 .case .tags,.dbody .tags{display:flex;flex-wrap:wrap;gap:8px}
 .case .tags{min-height:24px;margin-top:16px;padding:0 20px}
-.tag{display:inline-block;height:24px;padding:0 10px;border-radius:999px;background:var(--sand);color:var(--blue);font-size:12px;font-weight:500;line-height:24px;font-style:normal}
+.tag{display:inline-block;box-sizing:border-box;height:24px;min-width:65px;padding:0 10px;border:1px solid var(--blue);border-radius:999px;background:transparent;color:var(--blue);font-size:12px;font-weight:500;line-height:22px;text-align:center;font-style:normal}
 .case h3{margin-top:12px;padding:0 20px;font-weight:700;font-size:20px;line-height:30px;color:var(--ink);transition:color .2s}
 .case .open{display:block;width:100%;text-align:left;font:inherit;color:inherit;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;cursor:pointer}
 .case .open::after{content:"";position:absolute;inset:0;z-index:1}
