@@ -292,10 +292,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .bmain .grid{margin-top:45px}
 .empty{margin-top:45px;color:var(--muted);font-size:16px;line-height:31px}
 
-.pager{display:flex;align-items:center;justify-content:center;margin-top:28px;font-size:14px}
-.pg-prev,.pg-next{display:inline-flex;align-items:center;height:38px;font-size:14px;font-weight:500;letter-spacing:.03em;color:var(--blue);line-height:24px;white-space:nowrap}
-.pg-prev{width:105px;text-align:left;margin-right:15px}
-.pg-next{margin-left:43px}
+.pager{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:28px;font-size:14px}
+.pg-prev,.pg-next{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;font-size:14px;font-weight:500;letter-spacing:0;color:var(--blue);line-height:24px;white-space:nowrap}
 .pg-prev:disabled,.pg-next:disabled{color:#b7ada4;cursor:default}
 .pg-nums{display:flex;align-items:center;gap:15px}
 .pg-n{width:38px;height:38px;border-radius:50%;background:var(--bg);color:var(--blue);font-size:14px;font-weight:500;line-height:24px;display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
@@ -424,8 +422,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .card{min-height:0}
   .abody ol.points li{padding:12px 0 12px 48px}
   .abody ol.points li::before{left:0;font-size:13px}
-  .pg-prev{width:auto;margin-right:6px}
-  .pg-next{margin-left:6px}
+  .pager{gap:6px}
   .pg-nums{gap:6px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -535,9 +532,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .card::after{left:0;right:0;bottom:0}
   .related .card::after{left:10px;right:10px}
   .pager{margin-top:33px}
-  .pg-prev,.pg-next{width:38px;margin:0;font-size:14px;justify-content:flex-start}
-  .pg-prev{padding-left:8px}
-  .pg-next{padding-left:19px}
   .crumbs{font-size:12px;gap:0 10px}
   .ahead h1{margin-top:23.7px;font-size:24px;line-height:38px;letter-spacing:.5px}
   .ahead .meta{margin-top:10.5px}
@@ -572,13 +566,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .related .grid{margin-top:22px}
 }
 
-@media (max-width:900px){
-  .pg-prev .pw,.pg-next .pw{display:none}
-}
 @media (min-width:641px) and (max-width:900px){
-  .pg-prev{width:33px;margin-right:0}
-  .pg-next{margin-left:22px}
+  .pager{gap:22px}
   .pg-nums{gap:22px}
+  .pg-prev,.pg-next{width:42px;height:42px}
   .pg-n,.pg-gap{width:42px;height:42px}
 }
 
