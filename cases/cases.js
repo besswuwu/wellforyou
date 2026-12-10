@@ -152,7 +152,6 @@
     cchips.forEach(function(c){c.addEventListener('click',function(){cs.tag=c.getAttribute('data-tag');cs.page=1;crender();});});
     function csearch(){cs.q=(cq.value||'').replace(/\s+/g,'').toLowerCase();cs.page=1;crender();}
     cform.addEventListener('submit',function(e){e.preventDefault();csearch();});
-    cq.addEventListener('input',csearch);
     function menu(open){sortMenu.hidden=!open;sortBtn.setAttribute('aria-expanded',open?'true':'false');}
     sortBtn.addEventListener('click',function(e){e.stopPropagation();menu(sortMenu.hidden);});
     sortOpts.forEach(function(b){b.addEventListener('click',function(){cs.old=b.getAttribute('data-sort')==='old';cs.page=1;crender();menu(false);sortBtn.focus();});});

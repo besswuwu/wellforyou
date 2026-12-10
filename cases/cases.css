@@ -228,9 +228,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .card:hover .cv img{transform:scale(1.04)}
 .card:hover h3{color:var(--blue)}
 .card:hover .btn-s{border-color:var(--blue);color:var(--blue)}
-.card[hidden],.feat[hidden]{display:none}
+.card[hidden],.feat[hidden],.pager[hidden]{display:none}
 .grid .dup{display:none}
-.grid.filtering .dup{display:block}
+.grid.filtering .dup:not([hidden]){display:block}
 
 /* ---------- 列表頁：頁首 ---------- */
 .bhero{position:relative;height:420px;overflow:hidden;background:var(--bg)}
@@ -291,6 +291,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .fchip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff}
 .bmain .grid{margin-top:45px}
 .empty{margin-top:45px;color:var(--muted);font-size:16px;line-height:31px}
+.empty:not([hidden]){display:flex;align-items:center;justify-content:center;min-height:min(46vh,380px);padding:0 24px;text-align:center}
 
 .pager{display:flex;align-items:center;justify-content:center;gap:15px;margin-top:28px;font-size:14px}
 .pg-prev,.pg-next{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;font-size:14px;font-weight:500;letter-spacing:0;color:var(--blue);line-height:24px;white-space:nowrap}
@@ -498,21 +499,21 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (max-width:640px){
   :root{--m:calc(100vw/390)}
   .bhero{overflow:hidden;padding-bottom:15px}
-  .bhero .wrap{min-height:485px;padding-top:44px}
+  .bhero .wrap{min-height:0;padding-top:44px;padding-bottom:32px}
   .bhero .label{font-size:12px;letter-spacing:1px;line-height:20px}
   .bhero .h-en{margin-top:9.9px;font-size:34px;line-height:42.2px;letter-spacing:-1.1px}
   .bhero .h-zh{margin-top:1px;font-size:24px;line-height:38.2px;letter-spacing:.5px}
   .bhero .lead{margin-top:21.2px;max-width:344px;font-size:14px;line-height:26px}
-  .bhero .art{position:absolute;left:calc(219*var(--m));right:auto;bottom:-2px;width:calc(206.4*var(--m));height:auto;margin:0}
+  .bhero .art{display:none}
   .bhero .wrap::after{position:absolute;left:var(--pad);right:var(--pad);bottom:0;margin:0}
   .bmain{padding:26px 0 42px}
   .bmain .feat{margin-top:0}
   .feat .cv{height:260px}
   .feat .cv img{left:15.3%;top:15px;margin-top:0;width:71.65%;height:230px}
-  .feat .tx{align-items:stretch;gap:0;padding:27.8px 24px 49px}
+  .feat .tx{align-items:stretch;gap:0;padding:27.8px 24px 46px}
   .feat h2{margin-top:23.2px;font-size:24px;line-height:38px;letter-spacing:.5px}
   .feat .sum{margin-top:22px;font-size:13px;line-height:26px;letter-spacing:.5px;-webkit-line-clamp:3}
-  .feat .btn-b{align-self:flex-end;margin-top:46px}
+  .feat .btn-b{align-self:flex-start;margin-top:26px}
   .fbar{margin-top:33px;gap:38px 24px}
   .fbar .filters{gap:10px;margin:0 10px}
   .fchip{min-width:101px;height:40px;padding:0 14px;white-space:nowrap}
@@ -685,11 +686,11 @@ html.lock{overflow:hidden}
 /* ===== 設計師手機版（390）：案例分享 ===== */
 @media (max-width:640px){
   .bhero{padding-bottom:0}
-  .bhero .wrap{min-height:500px}
+  .bhero .wrap{min-height:0;padding-bottom:32px}
   .bhero .label{font-size:16px;letter-spacing:.5px}
   .bhero .h-zh{margin-top:3.7px}
   .bhero .lead{margin-top:18.4px}
-  .bhero .art{left:calc(195*var(--m));bottom:14px}
+  .bhero .art{display:none}
   .bmain{padding:26px 0 59px}
   .bmain .fbar{margin-top:40.2px}
   .bmain .cgrid{margin-top:55px;gap:52px 0}
