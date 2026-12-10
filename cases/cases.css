@@ -444,12 +444,12 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 @media (min-width:641px) and (max-width:900px){
   :root{--t:calc(100vw/820)}
   .bhero{overflow:hidden;padding-bottom:10px}
-  .bhero .wrap{min-height:517.9px;padding-top:44px}
+  .bhero .wrap{min-height:0;padding-top:44px;padding-bottom:40px}
   .bhero .label{font-size:16px;line-height:20px}
   .bhero .h-en{margin-top:14.7px;font-size:48px;line-height:58px;letter-spacing:-.03em}
   .bhero .h-zh{margin-top:.4px;font-size:34px;line-height:47.6px;letter-spacing:.7px}
   .bhero .lead{margin-top:14.1px;max-width:520px;font-size:15px;line-height:30px}
-  .bhero .art{position:absolute;left:calc(580*var(--t));right:auto;bottom:7.9px;width:calc(240*var(--t));height:auto;margin:0}
+  .bhero .art{display:none}
   .bhero .wrap::after{position:absolute;left:var(--pad);right:var(--pad);bottom:0;margin:0}
   .bmain{padding:25px 0 70px}
   .bmain .feat{margin-top:0}
@@ -666,10 +666,10 @@ html.lock{overflow:hidden}
 /* ===== 設計師平板版（820）：案例分享 ===== */
 @media (min-width:641px) and (max-width:900px){
   .bhero{padding-bottom:0}
-  .bhero .wrap{min-height:527.9px}
+  .bhero .wrap{min-height:0;padding-bottom:40px}
   .bhero .h-en{margin-top:9.7px;line-height:55.2px}
   .bhero .h-zh{margin-top:8.2px}
-  .bhero .art{left:calc(531.6*var(--t));bottom:1px}
+  .bhero .art{display:none}
   .bmain{padding:45px 0 75px}
   .bmain .fbar{margin-top:0;gap:16px 24px}
   .bmain .cgrid{margin-top:45px;gap:42px 26px}
