@@ -49,15 +49,12 @@
   </div>
 </header>
 <main id="main">
-  <style>.nf{width:min(640px,calc(100% - 2*var(--pad)));margin:0 auto;padding:clamp(72px,12vw,140px) 0 clamp(80px,12vw,150px);text-align:center}.nf h1{margin:18px 0 0;font-weight:900;font-size:clamp(28px,5vw,38px);line-height:1.4;letter-spacing:.02em;color:var(--ink)}.nf p.tx{margin:22px 0 0;font-size:15px;line-height:31px;color:var(--ink)}.nf .nfb{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}</style>
+  <style>.nf{width:min(640px,calc(100% - 2*var(--pad)));margin:0 auto;padding:clamp(64px,10vw,120px) 0 clamp(88px,12vw,150px);text-align:center}.nf .nfn{margin:0;font-family:var(--en);font-weight:500;font-size:clamp(96px,22vw,200px);line-height:1;letter-spacing:-.04em;color:var(--blue)}.nf h1{margin:20px 0 0;font-weight:900;font-size:clamp(28px,5vw,38px);line-height:1.4;letter-spacing:.02em;color:var(--ink)}.nf p.tx{margin:20px 0 0;font-size:15px;line-height:31px;color:var(--ink)}.nf .nfb{margin-top:44px;display:flex;justify-content:center}</style>
   <section class="nf">
-    <p class="label">404</p>
+    <p class="nfn" aria-hidden="true">404</p>
     <h1>找不到這個頁面</h1>
-    <p class="tx">您要找的頁面可能已經搬家，或網址輸入有誤。可以回到首頁，或看看部落格裡的貓咪照顧文章。</p>
-    <div class="nfb">
-      <a class="pill pill-o pill-lg" href="/">回到首頁 <svg class="ar" aria-hidden="true"><use href="#arr"/></svg></a>
-      <a class="pill pill-g pill-lg" href="/blog/">看部落格文章</a>
-    </div>
+    <p class="tx">您要找的頁面可能已經搬家，或網址輸入有誤。</p>
+    <div class="nfb"><a class="pill pill-g back go" href="/"><svg class="ar" aria-hidden="true"><use href="#arr-r"/></svg> 回到首頁</a></div>
   </section>
 </main>
 <footer class="foot" id="contact">
