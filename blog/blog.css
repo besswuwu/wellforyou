@@ -96,6 +96,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .fcol.soc svg{display:block;width:100%;height:100%}
 .fbot{display:contents}
 .fbot .cp{position:absolute;left:calc(493*var(--k));top:calc(593*var(--k));margin:0;font-size:14px;letter-spacing:.03em;line-height:25px}
+.fbot .cp a{margin-left:1.6em;text-decoration:underline;text-underline-offset:3px}
 .fbot .pill{position:absolute;left:calc(1090*var(--k));top:calc(502.4*var(--k));width:calc(258*var(--k));height:calc(65*var(--k))}
 .top-btn{position:absolute;right:calc(91*var(--k));top:calc(-22*var(--k));width:68px;height:68px;border-radius:50%;border:1px solid #fff;background:var(--blue);color:#fff;font-family:var(--en);font-weight:700;font-size:12px;letter-spacing:.05em;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;z-index:3;transition:background .25s,color .25s}
 .top-btn:hover{background:#fff;color:var(--blue)}
