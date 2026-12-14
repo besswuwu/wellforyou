@@ -203,7 +203,7 @@ const SCHEMA = [
     {t: 'step', id: 'key', label: '鑰匙另約取或還趟數', hint: '每趟 +$200，取、還各計一趟', max: 200}
   ]},
   {title: '優惠（折扣類擇優，不疊加）', items: [
-    {t: 'chk', id: 'founder', label: '創始客戶 8 折', hint: '限量前 10 組，須簽行銷使用同意；以小計（A～F）打 8 折'},
+    {t: 'chk', id: 'founder', label: '新客 8 折', hint: '第一次使用的客人，須簽行銷使用同意；以小計（A～F）打 8 折'},
     {t: 'chk', id: 'bundle', label: '多趟套裝', hint: '連續 5 趟起每趟 −$50，10 趟起每趟 −$80'},
     {t: 'chk', id: 'repeat', label: '回購客戶', hint: '每趟 −$30，主要用於 1～4 趟；達套裝門檻時與套裝擇優'}
   ]},
@@ -450,7 +450,7 @@ function calc() {
 
   // G 折扣類：擇優不疊加
   const cand = [];
-  if ($('#founder').checked) cand.push({id: 'A', name: '創始客戶 8 折', amount: Math.round(subtotal * (1 - R.discounts.founder)), calc: `小計 ${money(subtotal)} × 20%`});
+  if ($('#founder').checked) cand.push({id: 'A', name: '新客 8 折', amount: Math.round(subtotal * (1 - R.discounts.founder)), calc: `小計 ${money(subtotal)} × 20%`});
   if ($('#bundle').checked) {
     const per = T >= 10 ? R.discounts.bundle10 : (T >= 5 ? R.discounts.bundle5 : 0);
     if (!per) warns.push('多趟套裝需連續 5 趟以上，目前趟數未達。');
@@ -529,7 +529,7 @@ function formText(c) {
   if (I.key) adds.push(`鑰匙另約取或還 +200/趟（${I.key} 趟）`);
   const gDisc = c.disc.filter(d => d.code === 'G'), gSum = gDisc.reduce((x, d) => x + d.amount, 0);
   const letters = [];
-  for (const d of gDisc) if (d.id) letters.push({A: 'A. 創始客戶8折（需同意行銷使用）', B: 'B. 回購：每趟-30', C: 'C. 多趟：5趟每趟-50', D: 'D. 多趟：10趟每趟-80'}[d.id]);
+  for (const d of gDisc) if (d.id) letters.push({A: 'A. 新客8折（需同意行銷使用）', B: 'B. 回購：每趟-30', C: 'C. 多趟：5趟每趟-50', D: 'D. 多趟：10趟每趟-80'}[d.id]);
   if (I.same2) letters.push(`E. 同日兩趟第二趟-100（${I.same2} 次）`);
   const refSum = c.disc.filter(d => d.code === 'H').reduce((x, d) => x + d.amount, 0);
   L.push('貓咪照護資料與費用結算表：填寫對照（依表單欄位順序）');
