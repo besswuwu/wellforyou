@@ -584,7 +584,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .acover.full picture{display:block;width:100%;height:100%}
 .acover.full img{position:static;left:auto;top:auto;transform:none;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover}
 @media (min-width:901px){.acover.full{aspect-ratio:5/2}}
-@media (min-width:641px) and (max-width:760px){.card .cv.full{height:auto;aspect-ratio:5/3}}
+@media (min-width:481px) and (max-width:760px){.card .cv.full{height:auto;aspect-ratio:5/3}}
 
 /* ---------- 案例分享：列表卡片 ---------- */
 /* 卡片寬度是原本三欄的 95%（照片縮小 5%），左右貼齊內容寬度，欄距自動變寬 */
